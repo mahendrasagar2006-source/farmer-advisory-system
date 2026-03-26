@@ -1,0 +1,88 @@
+# 🌾 Smart Crop Advisory System
+
+A beginner-friendly AI-based crop recommendation system built for **Smart India Hackathon**.
+
+---
+
+## 📌 Problem Statement
+Small and marginal farmers lack access to expert agricultural advice.
+They do not know which crop is best for their land, season, and water conditions.
+
+## ✅ Solution
+A simple web app that recommends the best crop based on:
+- Soil Type
+- Season
+- Water Availability
+
+---
+
+## 🗂️ Project Structure
+
+```
+smart_crop_advisory/
+├── app.py          ← Main Streamlit application
+├── crop_data.csv   ← Crop knowledge dataset
+└── README.md       ← Project documentation
+```
+
+---
+
+## 🛠️ Technologies Used
+
+| Component      | Technology        |
+|----------------|-------------------|
+| Frontend       | Streamlit         |
+| Backend        | Python            |
+| Data           | CSV Dataset       |
+| Language       | Python 3.x        |
+
+---
+
+## ⚙️ How to Run
+
+**Step 1:** Install required libraries
+```bash
+pip install streamlit pandas
+```
+
+**Step 2:** Run the application
+```bash
+streamlit run app.py
+```
+
+**Step 3:** Open in browser — Streamlit will open automatically.
+
+---
+
+## 📊 Example
+
+| Input         | Value   |
+|---------------|---------|
+| Soil Type     | Clay    |
+| Season        | Kharif  |
+| Water         | High    |
+
+**Output:** Recommended Crop → **Rice**
+
+---
+
+## 🚀 Future Improvements
+- Weather API integration (OpenWeatherMap)
+- Machine Learning model (Random Forest)
+- Soil health card integration
+- Crop disease detection (image upload)
+- Mobile app for farmers
+- Local language support (Telugu, Hindi)
+
+---
+
+## 🎯 Hackathon Presentation Points
+1. Problem — Farmers lack crop advisory
+2. Solution — Simple AI web app
+3. Demo — Live Streamlit app
+4. Impact — Helps small farmers increase yield
+5. Future — ML, Weather API, Mobile App
+
+---
+
+*Built for Smart India Hackathon 🇮🇳 | Python + Streamlit*

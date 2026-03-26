@@ -1,0 +1,13 @@
+soil,season,water,crop
+Red,Kharif,Medium,Chili
+Black,Kharif,Medium,Cotton
+Clay,Kharif,High,Rice
+Sandy,Kharif,Low,Millet
+Red,Rabi,Medium,Groundnut
+Black,Rabi,Medium,Wheat
+Clay,Rabi,High,Rice
+Sandy,Rabi,Low,Barley
+Red,Summer,Medium,Maize
+Black,Summer,Medium,Sorghum
+Clay,Summer,High,Rice
+Sandy,Summer,Low,Pearl Millet
